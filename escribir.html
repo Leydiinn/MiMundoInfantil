@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Actividad interactiva para aprender a escribir letras.">
+
+    <title>Aprende a escribir | Mi Mundo Infantil</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- ==================== ENCABEZADO ==================== -->
+
+    <header class="encabezado">
+
+        <div class="contenedor encabezado-contenido">
+
+            <a href="index.html" class="logo">
+
+                <span class="logo-principal">
+                    Mi Mundo
+                </span>
+
+                <span class="logo-secundario">
+                    Infantil
+                </span>
+
+            </a>
+
+
+            <nav class="navegacion" aria-label="Navegación principal">
+
+                <a href="index.html" class="enlace-nav">
+                    Inicio
+                </a>
+
+                <a href="colores.html" class="enlace-nav">
+                    Colores
+                </a>
+
+                <a href="juegos.html" class="enlace-nav">
+                    Juegos
+                </a>
+
+                <a href="reto.html" class="enlace-nav">
+                    Reto final
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==================== CONTENIDO ==================== -->
+
+    <main>
+
+        <section class="seccion">
+
+            <div class="contenedor">
+
+                <div class="encabezado-seccion">
+
+                    <span class="etiqueta">
+                        ACTIVIDAD 07
+                    </span>
+
+                    <h1>
+                        Aprende a escribir
+                    </h1>
+
+                    <p>
+                        Sigue los puntitos con el cursor
+                        para formar la letra.
+                    </p>
+
+                </div>
+
+
+                <!-- ==================== JUEGO ==================== -->
+
+                <div class="juego-escritura">
+
+                    <div class="instruccion-escritura">
+
+                        <span class="titulo-juego">
+                            SIGUE LA LETRA
+                        </span>
+
+                        <p id="letraInstruccion">
+                            Completa la letra siguiendo
+                            los puntos.
+                        </p>
+
+                    </div>
+
+
+                    <!-- ÁREA DE ESCRITURA -->
+
+                    <div class="area-escritura">
+
+                        <canvas
+                            id="canvasEscritura"
+                            width="500"
+                            height="400"
+                            aria-label="Área para practicar la escritura">
+                        </canvas>
+
+                    </div>
+
+
+                    <!-- PROGRESO -->
+
+                    <div class="progreso-escritura">
+
+                        <span>
+                            Progreso
+                        </span>
+
+                        <div class="barra-progreso">
+
+                            <div
+                                id="progresoEscritura"
+                                class="progreso-actual">
+                            </div>
+
+                        </div>
+
+                        <span
+                            id="porcentajeEscritura">
+                            0%
+                        </span>
+
+                    </div>
+
+
+                    <!-- MENSAJE -->
+
+                    <div
+                        id="mensajeEscritura"
+                        class="mensaje mensaje-normal"
+                        aria-live="polite">
+                        Comienza siguiendo los puntos.
+                    </div>
+
+
+                    <!-- LETRA -->
+
+                    <div
+                        id="letraActual"
+                        class="letra-actual">
+                        A
+                    </div>
+
+
+                    <!-- BOTÓN -->
+
+                    <button
+                        id="reiniciarEscritura"
+                        class="boton boton-principal">
+
+                        Nueva letra
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+<!-- ==================== PIE DE PÁGINA ==================== -->
+
+<footer class="pie-pagina">
+
+    <div class="contenedor footer-contenido">
+
+        <div>
+
+            <h2>
+                Mi Mundo Infantil
+            </h2>
+
+            <p>
+                Proyecto educativo de Informática
+            </p>
+
+        </div>
+
+
+        <div class="footer-desarrolladora">
+
+            <span>
+                Desarrolladora
+            </span>
+
+            <strong>
+                Michell Leiva
+            </strong>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-final">
+
+        <p>
+            Segundo año | Proyecto HTML para Primera Infancia
+        </p>
+
+    </div>
+
+</footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

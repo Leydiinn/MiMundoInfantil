@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Reto final de Mi Mundo Infantil. Demuestra todo lo que aprendiste jugando.">
+
+    <title>Mi Mundo Infantil | Reto Final</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <!-- ==================== ENCABEZADO ==================== -->
+
+    <header class="encabezado">
+
+        <div class="contenedor encabezado-contenido">
+
+            <a href="index.html" class="logo">
+                <span class="logo-principal">Mi Mundo</span>
+                <span class="logo-secundario">Infantil</span>
+            </a>
+
+            <nav class="navegacion" aria-label="Navegación principal">
+
+                <a href="index.html" class="enlace-nav">
+                    Inicio
+                </a>
+
+                <a href="colores.html" class="enlace-nav">
+                    Colores
+                </a>
+
+                <a href="juegos.html" class="enlace-nav">
+                    Juegos
+                </a>
+
+                <a href="reto.html" class="enlace-nav activo">
+                    Reto final
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==================== CONTENIDO PRINCIPAL ==================== -->
+
+    <main>
+
+        <section class="hero">
+
+            <div class="contenedor hero-contenido">
+
+                <div class="hero-texto">
+
+                    <span class="etiqueta">
+                        RETO FINAL
+                    </span>
+
+                    <h1>
+                        ¡Demuestra todo
+                        <span>lo que aprendiste!</span>
+                    </h1>
+
+                    <p>
+                        Has aprendido colores, figuras, letras,
+                        números, animales y hábitos saludables.
+                        Ahora es momento de poner a prueba
+                        tus conocimientos.
+                    </p>
+
+                    <div class="hero-botones">
+
+                        <button
+                            type="button"
+                            class="boton boton-reto"
+                            id="comenzarReto">
+                            Comenzar reto
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="hero-visual" aria-hidden="true">
+
+                    <div class="figura-decorativa figura-uno"></div>
+                    <div class="figura-decorativa figura-dos"></div>
+                    <div class="figura-decorativa figura-tres"></div>
+
+                    <div class="tarjeta-aprendizaje">
+
+                        <div class="icono-aprendizaje">
+                            ⭐
+                        </div>
+
+                        <h2>
+                            ¡Tú puedes!
+                        </h2>
+
+                        <p>
+                            Responde las preguntas
+                            y consigue puntos.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== RETO ==================== -->
+
+        <section
+            class="seccion"
+            id="zonaReto"
+            style="display: none;">
+
+            <div class="contenedor">
+
+                <div class="encabezado-seccion">
+
+                    <span class="etiqueta">
+                        DESAFÍO
+                    </span>
+
+                    <h2 id="preguntaReto">
+                        Pregunta
+                    </h2>
+
+                    <p id="progresoReto">
+                        Pregunta 1 de 6
+                    </p>
+
+                </div>
+
+
+                <div class="grid-actividades">
+
+                    <button
+                        type="button"
+                        class="boton boton-secundario opcion-reto"
+                        data-respuesta="a">
+                        Respuesta A
+                    </button>
+
+                    <button
+                        type="button"
+                        class="boton boton-secundario opcion-reto"
+                        data-respuesta="b">
+                        Respuesta B
+                    </button>
+
+                    <button
+                        type="button"
+                        class="boton boton-secundario opcion-reto"
+                        data-respuesta="c">
+                        Respuesta C
+                    </button>
+
+                </div>
+
+
+                <div
+                    id="mensajeReto"
+                    class="mensaje mensaje-normal">
+
+                    Elige la respuesta correcta.
+
+                </div>
+
+
+                <div style="text-align: center; margin-top: 25px;">
+
+                    <strong id="puntosReto">
+                        Puntos: 0
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== RESULTADO ==================== -->
+
+        <section
+            class="seccion"
+            id="resultadoReto"
+            style="display: none;">
+
+            <div class="contenedor">
+
+                <div class="encabezado-seccion">
+
+                    <span class="etiqueta">
+                        ¡RETO COMPLETADO!
+                    </span>
+
+                    <h2 id="tituloResultado">
+                        ¡Excelente trabajo!
+                    </h2>
+
+                    <p id="textoResultado">
+                        Has terminado el reto final.
+                    </p>
+
+                    <p id="puntuacionFinal">
+                        Puntos: 0
+                    </p>
+
+                    <a
+                       href="escritura.html"
+                       class="boton boton-principal">
+                      Continuar con el reto final
+                       </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+<!-- ==================== PIE DE PÁGINA ==================== -->
+
+<footer class="pie-pagina">
+
+    <div class="contenedor footer-contenido">
+
+        <div>
+
+            <h2>
+                Mi Mundo Infantil
+            </h2>
+
+            <p>
+                Proyecto educativo de Informática
+            </p>
+
+        </div>
+
+
+        <div class="footer-desarrolladora">
+
+            <span>
+                Desarrolladora
+            </span>
+
+            <strong>
+                Michell Leiva
+            </strong>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-final">
+
+        <p>
+            Segundo año | Proyecto HTML para Primera Infancia
+        </p>
+
+    </div>
+
+</footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

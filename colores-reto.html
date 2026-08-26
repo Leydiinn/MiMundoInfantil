@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Actividad interactiva para aprender a mezclar colores.">
+
+    <title>
+        Mi Mundo Infantil | Laboratorio de Colores
+    </title>
+
+    <link rel="stylesheet"
+        href="css/estilos.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ==================== ENCABEZADO ==================== -->
+
+    <header class="encabezado">
+
+        <div class="contenedor encabezado-contenido">
+
+            <a href="index.html" class="logo">
+
+                <span class="logo-principal">
+                    Mi Mundo
+                </span>
+
+                <span class="logo-secundario">
+                    Infantil
+                </span>
+
+            </a>
+
+
+            <nav class="navegacion"
+                aria-label="Navegación principal">
+
+                <a href="index.html"
+                    class="enlace-nav">
+                    Inicio
+                </a>
+
+                <a href="colores.html"
+                    class="enlace-nav activo">
+                    Colores
+                </a>
+
+                <a href="juegos.html"
+                    class="enlace-nav">
+                    Juegos
+                </a>
+
+                <a href="reto.html"
+                    class="enlace-nav">
+                    Reto final
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ==================== CONTENIDO ==================== -->
+
+    <main>
+
+
+        <!-- ==================== HERO ==================== -->
+
+        <section class="hero">
+
+            <div class="contenedor hero-contenido">
+
+
+                <div class="hero-texto">
+
+                    <span class="etiqueta">
+                        ACTIVIDAD 08
+                    </span>
+
+
+                    <h1>
+
+                        Laboratorio de
+
+                        <span>
+                            colores
+                        </span>
+
+                    </h1>
+
+
+                    <p>
+
+                        Experimenta mezclando colores
+                        y descubre qué color aparece.
+
+                    </p>
+
+                </div>
+
+
+
+                <div class="hero-visual"
+                    aria-hidden="true">
+
+
+                    <div class="figura-decorativa figura-uno">
+                    </div>
+
+                    <div class="figura-decorativa figura-dos">
+                    </div>
+
+                    <div class="figura-decorativa figura-tres">
+                    </div>
+
+
+                    <div class="tarjeta-aprendizaje">
+
+
+                        <div class="icono-aprendizaje">
+
+                            LAB
+
+                        </div>
+
+
+                        <h2>
+
+                            ¡Experimenta!
+
+                        </h2>
+
+
+                        <p>
+
+                            Mezcla colores
+                            y aprende jugando.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==================== ACTIVIDAD ==================== -->
+
+        <section class="seccion laboratorio-seccion">
+
+
+            <div class="contenedor">
+
+
+                <div class="encabezado-seccion">
+
+
+                    <span class="etiqueta">
+
+                        EXPERIMENTO
+
+                    </span>
+
+
+                    <h2 id="instruccionColor">
+
+                        Mezcla los colores
+
+                    </h2>
+
+
+                    <p>
+
+                        Arrastra los dos colores
+                        indicados hasta el recipiente.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- ==================== PINTURAS ==================== -->
+
+                <div class="colores-laboratorio">
+
+
+                    <div
+                        class="color-pintura color-rojo"
+                        draggable="true"
+                        data-color="rojo"
+                        data-nombre="Rojo">
+
+                        <span>
+                            Rojo
+                        </span>
+
+                    </div>
+
+
+
+                    <div
+                        class="color-pintura color-amarillo"
+                        draggable="true"
+                        data-color="amarillo"
+                        data-nombre="Amarillo">
+
+                        <span>
+                            Amarillo
+                        </span>
+
+                    </div>
+
+
+
+                    <div
+                        class="color-pintura color-azul"
+                        draggable="true"
+                        data-color="azul"
+                        data-nombre="Azul">
+
+                        <span>
+                            Azul
+                        </span>
+
+                    </div>
+
+
+
+                    <div
+                        class="color-pintura color-blanco"
+                        draggable="true"
+                        data-color="blanco"
+                        data-nombre="Blanco">
+
+                        <span>
+                            Blanco
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- ==================== ZONA DE MEZCLA ==================== -->
+
+                <div class="zona-mezcla"
+                    id="zonaMezcla">
+
+
+                    <div
+                        id="recipienteColor"
+                        class="recipiente-color">
+
+
+                        <div class="recipiente-interior">
+
+                            <span id="textoRecipiente">
+
+                                Arrastra aquí
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div
+                        id="coloresSeleccionados"
+                        class="colores-seleccionados">
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- ==================== RESULTADO ==================== -->
+
+                <div
+                    id="resultadoColor"
+                    class="resultado-color">
+
+
+                    <div
+                        id="muestraResultado"
+                        class="muestra-resultado">
+
+                    </div>
+
+
+                    <h3 id="nombreResultado">
+
+                        Resultado
+
+                    </h3>
+
+
+                    <p id="mensajeColor">
+
+                        Selecciona los colores
+                        para comenzar.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- ==================== PROGRESO ==================== -->
+
+                <div class="progreso-contenedor">
+
+
+                    <div class="progreso-info">
+
+
+                        <strong>
+
+                            Progreso
+
+                        </strong>
+
+
+                        <span id="porcentajeColores">
+
+                            0%
+
+                        </span>
+
+                    </div>
+
+
+
+                    <div class="barra-progreso">
+
+
+                        <div
+                            id="progresoColores"
+                            class="barra-progreso-relleno">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- ==================== MENSAJE ==================== -->
+
+                <div
+                    id="mensajeLaboratorio"
+                    class="mensaje mensaje-normal">
+
+                    Arrastra los colores indicados
+                    para comenzar el experimento.
+
+                </div>
+
+
+
+                <!-- ==================== BOTONES ==================== -->
+
+                <div class="botones-laboratorio">
+
+
+                    <button
+                        type="button"
+                        id="reiniciarColores"
+                        class="boton boton-secundario">
+
+                        Reiniciar
+
+                    </button>
+
+
+
+                    <button
+                        type="button"
+                        id="siguienteRetoColores"
+                        class="boton boton-principal">
+
+                         Ver mi puntuación
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==================== RESULTADO FINAL ==================== -->
+
+        <section
+            id="finalLaboratorio"
+            class="seccion final-laboratorio"
+            style="display: none;">
+
+
+            <div class="contenedor">
+
+
+                <div class="encabezado-seccion">
+
+
+                    <span class="etiqueta">
+
+                        ¡ACTIVIDAD COMPLETADA!
+
+                    </span>
+
+
+                    <h2>
+
+                         ¡Excelente trabajo!
+
+                    </h2>
+
+
+                    <p>
+
+                        Has terminado el Laboratorio
+                        de Colores.
+
+                    </p>
+
+
+
+                    <!-- ==================== PUNTUACIÓN ==================== -->
+
+                    <div class="resultado-final">
+
+
+                        <strong>
+
+                             Tu puntuación
+
+                        </strong>
+
+
+                        <span id="mezclasFinales">
+
+                            0 puntos
+
+                        </span>
+
+                    </div>
+
+
+
+                    <p id="mensajePuntuacion">
+
+                        ¡Lo hiciste genial!
+
+                    </p>
+
+
+
+                    <!-- ==================== REGRESAR ==================== -->
+
+                    <button
+                        type="button"
+                        id="continuarLaboratorio"
+                        class="boton boton-principal">
+
+                        Regresar al inicio
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+<!-- ==================== PIE DE PÁGINA ==================== -->
+
+<footer class="pie-pagina">
+
+    <div class="contenedor footer-contenido">
+
+        <div>
+
+            <h2>
+                Mi Mundo Infantil
+            </h2>
+
+            <p>
+                Proyecto educativo de Informática
+            </p>
+
+        </div>
+
+
+        <div class="footer-desarrolladora">
+
+            <span>
+                Desarrolladora
+            </span>
+
+            <strong>
+                Michell Leiva
+            </strong>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-final">
+
+        <p>
+            Segundo año | Proyecto HTML para Primera Infancia
+        </p>
+
+    </div>
+
+</footer>
+
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

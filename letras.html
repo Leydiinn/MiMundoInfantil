@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Actividad educativa para aprender las letras y el abecedario.">
+
+    <title>Letras divertidas | Mi Mundo Infantil</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header class="encabezado">
+
+        <div class="contenedor encabezado-contenido">
+
+            <a href="index.html" class="logo">
+                <span class="logo-principal">Mi Mundo</span>
+                <span class="logo-secundario">Infantil</span>
+            </a>
+
+            <nav class="navegacion" aria-label="Navegación principal">
+
+                <a href="index.html" class="enlace-nav">
+                    Inicio
+                </a>
+
+                <a href="colores.html" class="enlace-nav">
+                    Colores
+                </a>
+
+                <a href="juegos.html" class="enlace-nav activo">
+                    Juegos
+                </a>
+
+                <a href="reto.html" class="enlace-nav">
+                    Reto final
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main>
+
+        <section class="seccion">
+
+            <div class="contenedor">
+
+                <div class="encabezado-seccion">
+
+                    <span class="etiqueta">
+                        ACTIVIDAD 04
+                    </span>
+
+                    <h1>
+                        Letras divertidas
+                    </h1>
+
+                    <p>
+                        Aprende las letras del abecedario jugando.
+                    </p>
+
+                </div>
+
+
+                <!-- ABECEDARIO -->
+
+                <div class="abecedario-panel">
+
+                    <span class="titulo-juego">
+                        CONOCE EL ABECEDARIO
+                    </span>
+
+                    <div class="abecedario">
+
+                        <span>A</span>
+                        <span>B</span>
+                        <span>C</span>
+                        <span>D</span>
+                        <span>E</span>
+                        <span>F</span>
+                        <span>G</span>
+                        <span>H</span>
+                        <span>I</span>
+                        <span>J</span>
+                        <span>K</span>
+                        <span>L</span>
+                        <span>M</span>
+                        <span>N</span>
+                        <span>Ñ</span>
+                        <span>O</span>
+                        <span>P</span>
+                        <span>Q</span>
+                        <span>R</span>
+                        <span>S</span>
+                        <span>T</span>
+                        <span>U</span>
+                        <span>V</span>
+                        <span>W</span>
+                        <span>X</span>
+                        <span>Y</span>
+                        <span>Z</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- JUEGO DE LETRAS -->
+
+                <div class="juego-letras">
+
+                    <div class="letra-pregunta">
+
+                        <span class="titulo-juego">
+                            ¿QUÉ LETRA ES?
+                        </span>
+
+                        <div
+                            id="letraObjetivo"
+                            class="letra-muestra"
+                            aria-label="Letra que debes identificar">
+                        </div>
+
+                        <p id="preguntaLetra">
+                            Preparando actividad...
+                        </p>
+
+                    </div>
+
+
+                    <!-- OPCIONES -->
+
+                    <div class="opciones-letras">
+
+                        <button
+                            class="opcion-letra"
+                            data-letra="a">
+                            A
+                        </button>
+
+                        <button
+                            class="opcion-letra"
+                            data-letra="b">
+                            B
+                        </button>
+
+                        <button
+                            class="opcion-letra"
+                            data-letra="c">
+                            C
+                        </button>
+
+                        <button
+                            class="opcion-letra"
+                            data-letra="d">
+                            D
+                        </button>
+
+                    </div>
+
+
+                    <!-- MENSAJE -->
+
+                    <div
+                        id="mensajeLetras"
+                        class="mensaje mensaje-normal"
+                        aria-live="polite">
+                    </div>
+
+
+                    <!-- PUNTOS -->
+
+                    <div
+                        id="puntosLetras"
+                        class="contador-puntos">
+                        Puntos: 0
+                    </div>
+
+
+                    <!-- NUEVA LETRA -->
+
+                    <button
+                        id="reiniciarLetras"
+                        class="boton boton-principal">
+                        Nueva letra
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+<!-- ==================== PIE DE PÁGINA ==================== -->
+
+<footer class="pie-pagina">
+
+    <div class="contenedor footer-contenido">
+
+        <div>
+
+            <h2>
+                Mi Mundo Infantil
+            </h2>
+
+            <p>
+                Proyecto educativo de Informática
+            </p>
+
+        </div>
+
+
+        <div class="footer-desarrolladora">
+
+            <span>
+                Desarrolladora
+            </span>
+
+            <strong>
+                Michell Leiva
+            </strong>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-final">
+
+        <p>
+            Segundo año | Proyecto HTML para Primera Infancia
+        </p>
+
+    </div>
+
+</footer>
+    <!-- JAVASCRIPT -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

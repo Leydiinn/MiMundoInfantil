@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Actividad educativa para aprender sobre hábitos saludables.">
+
+    <title>Hábitos saludables | Mi Mundo Infantil</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- ==================== ENCABEZADO ==================== -->
+
+    <header class="encabezado">
+
+        <div class="contenedor encabezado-contenido">
+
+            <a href="index.html" class="logo">
+                <span class="logo-principal">Mi Mundo</span>
+                <span class="logo-secundario">Infantil</span>
+            </a>
+
+            <nav class="navegacion" aria-label="Navegación principal">
+
+                <a href="index.html" class="enlace-nav">
+                    Inicio
+                </a>
+
+                <a href="colores.html" class="enlace-nav">
+                    Colores
+                </a>
+
+                <a href="juegos.html" class="enlace-nav">
+                    Juegos
+                </a>
+
+                <a href="reto.html" class="enlace-nav">
+                    Reto final
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==================== CONTENIDO ==================== -->
+
+    <main>
+
+        <section class="seccion">
+
+            <div class="contenedor">
+
+                <div class="encabezado-seccion">
+
+                    <span class="etiqueta">
+                        ACTIVIDAD 06
+                    </span>
+
+                    <h1>
+                        Hábitos saludables
+                    </h1>
+
+                    <p>
+                        Observa la situación y elige la respuesta correcta.
+                    </p>
+
+                </div>
+
+
+                <!-- ==================== JUEGO ==================== -->
+
+                <div class="juego-habitos">
+
+                    <div class="habito-pregunta">
+
+                        <span class="titulo-juego">
+                            ¿ES UN HÁBITO SALUDABLE?
+                        </span>
+
+                        <div
+                            id="iconoHabito"
+                            class="icono-habito">
+                            ?
+                        </div>
+
+                        <h2 id="textoHabito">
+                            Preparando actividad...
+                        </h2>
+
+                    </div>
+
+
+                    <!-- OPCIONES -->
+
+                    <div class="opciones-habitos">
+
+                        <button
+                            class="opcion-habito saludable"
+                            data-respuesta="saludable">
+
+                            Sí, es saludable
+
+                        </button>
+
+
+                        <button
+                            class="opcion-habito no-saludable"
+                            data-respuesta="no">
+
+                            No es saludable
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- MENSAJE -->
+
+                    <div
+                        id="mensajeHabitos"
+                        class="mensaje mensaje-normal"
+                        aria-live="polite">
+                    </div>
+
+
+                    <!-- PUNTOS -->
+
+                    <div
+                        id="puntosHabitos"
+                        class="contador-puntos">
+
+                        Puntos: 0
+
+                    </div>
+
+
+                    <!-- NUEVA SITUACIÓN -->
+
+                    <button
+                        id="reiniciarHabitos"
+                        class="boton boton-principal">
+
+                        Nueva situación
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+<!-- ==================== PIE DE PÁGINA ==================== -->
+
+<footer class="pie-pagina">
+
+    <div class="contenedor footer-contenido">
+
+        <div>
+
+            <h2>
+                Mi Mundo Infantil
+            </h2>
+
+            <p>
+                Proyecto educativo de Informática
+            </p>
+
+        </div>
+
+
+        <div class="footer-desarrolladora">
+
+            <span>
+                Desarrolladora
+            </span>
+
+            <strong>
+                Michell Leiva
+            </strong>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-final">
+
+        <p>
+            Segundo año | Proyecto HTML para Primera Infancia
+        </p>
+
+    </div>
+
+</footer>
+    <!-- JAVASCRIPT -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

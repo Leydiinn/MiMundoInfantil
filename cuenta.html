@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Actividad educativa para aprender a contar objetos.">
+
+    <title>Cuenta y encuentra | Mi Mundo Infantil</title>
+
+    <link rel="stylesheet"
+        href="css/estilos.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         ENCABEZADO
+         ===================================================== -->
+
+    <header class="encabezado">
+
+        <div class="contenedor encabezado-contenido">
+
+
+            <!-- LOGO -->
+
+            <a href="index.html"
+                class="logo">
+
+                <span class="logo-principal">
+                    Mi Mundo
+                </span>
+
+                <span class="logo-secundario">
+                    Infantil
+                </span>
+
+            </a>
+
+
+            <!-- NAVEGACIÓN -->
+
+            <nav class="navegacion"
+                aria-label="Navegación principal">
+
+
+                <a href="index.html"
+                    class="enlace-nav">
+                    Inicio
+                </a>
+
+
+                <a href="colores.html"
+                    class="enlace-nav">
+                    Colores
+                </a>
+
+
+                <a href="juegos.html"
+                    class="enlace-nav">
+                    Juegos
+                </a>
+
+
+                <a href="cuenta.html"
+                    class="enlace-nav activo">
+                    Cuenta
+                </a>
+
+
+                <a href="reto.html"
+                    class="enlace-nav">
+                    Reto final
+                </a>
+
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         CONTENIDO PRINCIPAL
+         ===================================================== -->
+
+    <main>
+
+        <section class="seccion">
+
+
+            <div class="contenedor">
+
+
+                <!-- ENCABEZADO -->
+
+                <div class="encabezado-seccion">
+
+
+                    <span class="etiqueta">
+                        ACTIVIDAD 03
+                    </span>
+
+
+                    <h1>
+                        Cuenta y encuentra
+                    </h1>
+
+
+                    <p>
+                        Cuenta los objetos y selecciona
+                        el número correcto.
+                    </p>
+
+
+                </div>
+
+
+
+                <!-- =================================================
+                     JUEGO
+                     ================================================= -->
+
+                <div class="juego-cuenta">
+
+
+                    <!-- INSTRUCCIÓN -->
+
+                    <div class="cuenta-instruccion">
+
+
+                        <span class="titulo-juego">
+                            ¿CUÁNTOS HAY?
+                        </span>
+
+
+                        <p id="preguntaCuenta">
+                            Cuenta los objetos.
+                        </p>
+
+
+                    </div>
+
+
+
+                    <!-- =================================================
+                         OBJETOS
+                         ================================================= -->
+
+                    <div
+                        id="objetosCuenta"
+                        class="objetos-cuenta"
+                        aria-label="Objetos que debes contar">
+                    </div>
+
+
+
+                    <!-- =================================================
+                         OPCIONES DE NÚMEROS
+                         ================================================= -->
+
+                    <div class="opciones-numeros">
+
+
+                        <button
+                            class="opcion-numero"
+                            data-numero="1">
+                            1
+                        </button>
+
+
+                        <button
+                            class="opcion-numero"
+                            data-numero="2">
+                            2
+                        </button>
+
+
+                        <button
+                            class="opcion-numero"
+                            data-numero="3">
+                            3
+                        </button>
+
+
+                        <button
+                            class="opcion-numero"
+                            data-numero="4">
+                            4
+                        </button>
+
+
+                        <button
+                            class="opcion-numero"
+                            data-numero="5">
+                            5
+                        </button>
+
+
+                        <button
+                            class="opcion-numero"
+                            data-numero="6">
+                            6
+                        </button>
+
+
+                    </div>
+
+
+
+                    <!-- =================================================
+                         MENSAJE
+                         ================================================= -->
+
+                    <div
+                        id="mensajeCuenta"
+                        class="mensaje mensaje-normal"
+                        aria-live="polite">
+                    </div>
+
+
+
+                    <!-- =================================================
+                         PUNTOS
+                         ================================================= -->
+
+                    <div
+                        id="puntosCuenta"
+                        class="contador-puntos">
+
+                        Puntos: 0
+
+                    </div>
+
+
+
+                    <!-- =================================================
+                         NUEVA RONDA
+                         ================================================= -->
+
+                    <button
+                        id="reiniciarCuenta"
+                        class="boton boton-principal">
+
+                        Nueva ronda
+
+                    </button>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ==================== PIE DE PÁGINA ==================== -->
+
+<footer class="pie-pagina">
+
+    <div class="contenedor footer-contenido">
+
+        <div>
+
+            <h2>
+                Mi Mundo Infantil
+            </h2>
+
+            <p>
+                Proyecto educativo de Informática
+            </p>
+
+        </div>
+
+
+        <div class="footer-desarrolladora">
+
+            <span>
+                Desarrolladora
+            </span>
+
+            <strong>
+                Michell Leiva
+            </strong>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-final">
+
+        <p>
+            Segundo año | Proyecto HTML para Primera Infancia
+        </p>
+
+    </div>
+
+</footer>
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+         ===================================================== -->
+
+    <script src="js/script.js"></script>
+
+
+</body>
+
+</html>

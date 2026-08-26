@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Actividad interactiva para aprender a reconocer colores.">
+
+    <title>Caza de Colores | Mi Mundo Infantil</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header class="encabezado">
+
+        <div class="contenedor encabezado-contenido">
+
+            <a href="index.html" class="logo">
+                <span class="logo-principal">Mi Mundo</span>
+                <span class="logo-secundario">Infantil</span>
+            </a>
+
+            <nav class="navegacion" aria-label="Navegación principal">
+
+                <a href="index.html" class="enlace-nav">
+                    Inicio
+                </a>
+
+                <a href="colores.html" class="enlace-nav activo">
+                    Colores
+                </a>
+
+                <a href="juegos.html" class="enlace-nav">
+                    Juegos
+                </a>
+
+                <a href="reto.html" class="enlace-nav">
+                    Reto final
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main>
+
+        <section class="seccion">
+
+            <div class="contenedor">
+
+                <div class="encabezado-seccion">
+
+                    <span class="etiqueta">
+                        ACTIVIDAD 01
+                    </span>
+
+                    <h1>
+                        Caza de colores
+                    </h1>
+
+                    <p>
+                        Observa los colores y selecciona el que
+                        se te indique.
+                    </p>
+
+                </div>
+
+
+                <!-- PANEL DEL JUEGO -->
+
+                <div class="juego-colores">
+
+                    <div class="panel-instruccion">
+
+                        <span>
+                            BUSCA ESTE COLOR
+                        </span>
+
+                        <div
+                            id="colorObjetivo"
+                            class="color-objetivo"
+                            aria-label="Color que debes encontrar">
+                        </div>
+
+                        <p id="nombreColor">
+                            Preparando actividad...
+                        </p>
+
+                    </div>
+
+
+                    <!-- COLORES -->
+
+                    <div class="opciones-colores">
+
+                        <button
+                            class="opcion-color color-rojo"
+                            data-color="rosa"
+                            aria-label="Seleccionar color rojo">
+                        </button>
+
+                        <button
+                            class="opcion-color color-amarillo"
+                            data-color="amarillo"
+                            aria-label="Seleccionar color amarillo">
+                        </button>
+
+                        <button
+                            class="opcion-color color-celeste"
+                            data-color="celeste"
+                            aria-label="Seleccionar color celeste">
+                        </button>
+
+                        <button
+                            class="opcion-color color-lila"
+                            data-color="lila"
+                            aria-label="Seleccionar color lila">
+                        </button>
+
+                    </div>
+
+
+                    <!-- RESULTADO -->
+
+                    <div
+                        id="mensaje"
+                        class="mensaje mensaje-normal"
+                        aria-live="polite">
+                    </div>
+
+
+                    <!-- PUNTOS -->
+
+                    <div
+                        id="puntos"
+                        class="contador-puntos">
+                        Puntos: 0
+                    </div>
+
+
+                    <button
+                        id="reiniciarColores"
+                        class="boton boton-principal">
+                        Nueva ronda
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==================== PIE DE PÁGINA ==================== -->
+
+<footer class="pie-pagina">
+
+    <div class="contenedor footer-contenido">
+
+        <div>
+
+            <h2>
+                Mi Mundo Infantil
+            </h2>
+
+            <p>
+                Proyecto educativo de Informática
+            </p>
+
+        </div>
+
+
+        <div class="footer-desarrolladora">
+
+            <span>
+                Desarrolladora
+            </span>
+
+            <strong>
+                Michell Leiva
+            </strong>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-final">
+
+        <p>
+            Segundo año | Proyecto HTML para Primera Infancia
+        </p>
+
+    </div>
+
+</footer>
+    <!-- JAVASCRIPT -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
